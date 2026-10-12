@@ -451,6 +451,11 @@
       "provider": "douban",
       "source": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2021574101.jpg"
     },
+    "1308779": {
+      "path": "posters/movies/1308779.jpg",
+      "provider": "douban",
+      "source": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2209602029.jpg"
+    },
     "1308807": {
       "path": "posters/movies/1308807.jpg",
       "provider": "douban",
@@ -665,6 +670,11 @@
       "path": "posters/movies/1945330.jpg",
       "provider": "douban",
       "source": "https://img1.doubanio.com/view/photo/m_ratio_poster/public/p2363134750.jpg"
+    },
+    "1945336": {
+      "path": "posters/movies/1945336.jpg",
+      "provider": "douban",
+      "source": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p947402638.jpg"
     },
     "1966182": {
       "path": "posters/movies/1966182.jpg",
@@ -1606,6 +1616,11 @@
       "provider": "douban",
       "source": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2529365085.jpg"
     },
+    "26348846": {
+      "path": "posters/movies/26348846.jpg",
+      "provider": "douban",
+      "source": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2578485060.jpg"
+    },
     "26359270": {
       "path": "posters/movies/26359270.jpg",
       "provider": "douban",
@@ -2205,6 +2220,11 @@
       "path": "posters/movies/36743767.jpg",
       "provider": "douban",
       "source": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2922024674.jpg"
+    },
+    "36808876": {
+      "path": "posters/movies/36808876.jpg",
+      "provider": "douban",
+      "source": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933569626.jpg"
     },
     "36809864": {
       "path": "posters/movies/36809864.jpg",

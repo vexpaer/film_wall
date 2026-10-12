@@ -2,6 +2,672 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-10-12 01:48:01",
+		"id": 4963898389,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/1308779 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1308779/interest/4963898389",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "丹尼斯·奎德"
+				},
+				{
+					"name": "杰克·吉伦哈尔"
+				},
+				{
+					"name": "埃米·罗森"
+				},
+				{
+					"name": "达什·米霍克"
+				},
+				{
+					"name": "杰伊·桑德斯"
+				},
+				{
+					"name": "雪拉·渥德"
+				},
+				{
+					"name": "奥斯汀·尼可斯"
+				},
+				{
+					"name": "阿尔杰·史密斯"
+				},
+				{
+					"name": "富田谭玲"
+				},
+				{
+					"name": "萨沙·罗伊茨"
+				},
+				{
+					"name": "伊安·霍姆"
+				},
+				{
+					"name": "肯尼斯·威尔什"
+				},
+				{
+					"name": "罗宾·威尔科克"
+				},
+				{
+					"name": "贾森·布利克"
+				},
+				{
+					"name": "肯尼思·莫斯科"
+				},
+				{
+					"name": "蒂姆·滨口"
+				},
+				{
+					"name": "格伦·普拉默"
+				},
+				{
+					"name": "艾德里安·莱斯特"
+				},
+				{
+					"name": "理查德·麦克米伦"
+				},
+				{
+					"name": "内斯特·塞拉诺"
+				},
+				{
+					"name": "克里斯·布里顿"
+				},
+				{
+					"name": "瓦拉斯塔·瓦拉纳"
+				},
+				{
+					"name": "保利娜·利特尔"
+				},
+				{
+					"name": "艾伦·福西特"
+				},
+				{
+					"name": "霍华德·比莱尔曼"
+				},
+				{
+					"name": "约翰·麦克拉伦"
+				},
+				{
+					"name": "理查德·泽曼"
+				},
+				{
+					"name": "佩里·金"
+				},
+				{
+					"name": "弗兰克·方丹"
+				},
+				{
+					"name": "米米·库兹克"
+				},
+				{
+					"name": "维塔利·马卡罗夫"
+				},
+				{
+					"name": "阮朴生"
+				},
+				{
+					"name": "蒂姆·巴格来"
+				},
+				{
+					"name": "查克·沙曼塔"
+				},
+				{
+					"name": "菲利普·贾勒特"
+				},
+				{
+					"name": "艾安娜·奥申"
+				},
+				{
+					"name": "托尼·卡拉布雷塔"
+				},
+				{
+					"name": "薇安·温特"
+				},
+				{
+					"name": "希拉·麦卡锡"
+				},
+				{
+					"name": "汤姆·鲁尼"
+				},
+				{
+					"name": "艾米·斯洛安"
+				},
+				{
+					"name": "玛丽洛·贝吕古"
+				},
+				{
+					"name": "凯伦·格莱夫"
+				},
+				{
+					"name": "克里斯蒂安·特西尔"
+				},
+				{
+					"name": "乔·柯布登 "
+				},
+				{
+					"name": "卡罗琳·基南"
+				},
+				{
+					"name": "阿隆·鲁斯汀"
+				},
+				{
+					"name": "萨姆·伍兹"
+				},
+				{
+					"name": "杰克·劳弗"
+				},
+				{
+					"name": "吕克·莱图尔诺"
+				},
+				{
+					"name": "安妮·戴-琼斯"
+				},
+				{
+					"name": "埃马纽埃尔·奥斯-德马雷"
+				},
+				{
+					"name": "特里·辛普森"
+				},
+				{
+					"name": "何塞·拉蒙·罗萨里奥"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2004 / 美国 / 科幻 灾难 / 罗兰·艾默里奇 / 丹尼斯·奎德 杰克·吉伦哈尔",
+			"color_scheme": {
+				"_base_color": [
+					0.5957446808510638,
+					0.38842975206611563,
+					0.4745098039215686
+				],
+				"_avg_color": [
+					0.594017094017094,
+					0.28260869565217384,
+					0.5411764705882353
+				],
+				"primary_color_light": "6580a5",
+				"primary_color_dark": "4d637f",
+				"secondary_color": "f4f7f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/1308779.jpg",
+			"directors": [
+				{
+					"name": "罗兰·艾默里奇"
+				}
+			],
+			"genres": [
+				"科幻",
+				"灾难"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 3,
+					"title": "评分最高灾难片",
+					"uri": "douban://douban.com/subject_collection/natural_disasters?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "1308779",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2209602029.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2209602029.jpg"
+			},
+			"pubdate": [
+				"2004-05-28(中国大陆)"
+			],
+			"rating": {
+				"count": 586764,
+				"max": 10,
+				"star_count": 4,
+				"value": 8.3
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/1308779",
+			"subtype": "movie",
+			"title": "后天",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/1308779",
+			"url": "https://movie.douban.com/subject/1308779/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2004"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-10-12 01:48:01"
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-12 01:32:26",
+		"id": 4963892355,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/26348846 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/26348846/interest/4963892355",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "塔伦·埃哲顿"
+				},
+				{
+					"name": "杰米·福克斯"
+				},
+				{
+					"name": "本·门德尔森"
+				},
+				{
+					"name": "伊芙·休森"
+				},
+				{
+					"name": "詹米·多南"
+				},
+				{
+					"name": "蒂姆·明钦"
+				},
+				{
+					"name": "保罗·安德森"
+				},
+				{
+					"name": "F·默里·亚伯拉罕"
+				},
+				{
+					"name": "斯考特·格瑞南"
+				},
+				{
+					"name": "拉腊·罗西"
+				},
+				{
+					"name": "布乔恩·本辛森"
+				},
+				{
+					"name": "亚森·扎特·阿图尔"
+				},
+				{
+					"name": "乔什·赫德曼"
+				},
+				{
+					"name": "拉斯洛·阿隆"
+				},
+				{
+					"name": "罗德里克·希尔"
+				},
+				{
+					"name": "赖赟"
+				},
+				{
+					"name": "埃文特·斯特朗"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2018 / 美国 中国香港 克罗地亚 法国 匈牙利 / 动作 冒险 / 奥托·巴瑟斯特 / 塔伦·埃哲顿 杰米·福克斯",
+			"color_scheme": {
+				"_base_color": [
+					0.07619047619047618,
+					0.5172413793103448,
+					0.796078431372549
+				],
+				"_avg_color": [
+					0.06589147286821707,
+					0.589041095890411,
+					0.28627450980392155
+				],
+				"primary_color_light": "725237",
+				"primary_color_dark": "4c3724",
+				"secondary_color": "f9f7f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/26348846.jpg",
+			"directors": [
+				{
+					"name": "奥托·巴瑟斯特"
+				}
+			],
+			"genres": [
+				"动作",
+				"冒险"
+			],
+			"has_linewatch": true,
+			"honor_infos": [],
+			"id": "26348846",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2578485060.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2578485060.jpg"
+			},
+			"pubdate": [
+				"2019-12-27(中国大陆)"
+			],
+			"rating": {
+				"count": 12125,
+				"max": 10,
+				"star_count": 2.5,
+				"value": 5.2
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/26348846",
+			"subtype": "movie",
+			"title": "罗宾汉：起源",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/26348846",
+			"url": "https://movie.douban.com/subject/26348846/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2018"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-12 01:31:27",
+		"id": 4963891834,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/1945336 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1945336/interest/4963891834",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "詹姆斯·麦卡沃伊"
+				},
+				{
+					"name": "摩根·弗里曼"
+				},
+				{
+					"name": "安吉丽娜·朱莉"
+				},
+				{
+					"name": "特伦斯·斯坦普"
+				},
+				{
+					"name": "托马斯·克莱舒曼"
+				},
+				{
+					"name": "科曼"
+				},
+				{
+					"name": "克里斯汀·哈格"
+				},
+				{
+					"name": "马克·沃伦"
+				},
+				{
+					"name": "大卫·奥哈拉"
+				},
+				{
+					"name": "康斯坦丁·哈宾斯基"
+				},
+				{
+					"name": "达托·巴赫塔泽"
+				},
+				{
+					"name": "克里斯·帕拉特"
+				},
+				{
+					"name": "Lorna Scott"
+				},
+				{
+					"name": "索菲娅·哈克"
+				},
+				{
+					"name": "布莱恩·卡斯佩"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2008 / 美国 德国 / 动作 犯罪 奇幻 / 提莫·贝克曼贝托夫 / 詹姆斯·麦卡沃伊 摩根·弗里曼",
+			"color_scheme": {
+				"_base_color": [
+					0.08888888888888889,
+					0.689655172413793,
+					0.6823529411764706
+				],
+				"_avg_color": [
+					0.08823529411764706,
+					0.6640625,
+					0.5019607843137255
+				],
+				"primary_color_light": "a57033",
+				"primary_color_dark": "7f5627",
+				"secondary_color": "f9f7f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/1945336.jpg",
+			"directors": [
+				{
+					"name": "提莫·贝克曼贝托夫"
+				}
+			],
+			"genres": [
+				"动作",
+				"犯罪",
+				"奇幻"
+			],
+			"has_linewatch": true,
+			"honor_infos": [],
+			"id": "1945336",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p947402638.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p947402638.jpg"
+			},
+			"pubdate": [
+				"2008-10-09(中国大陆)"
+			],
+			"rating": {
+				"count": 194659,
+				"max": 10,
+				"star_count": 3.5,
+				"value": 7.4
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/1945336",
+			"subtype": "movie",
+			"title": "通缉令",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/1945336",
+			"url": "https://movie.douban.com/subject/1945336/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+			],
+			"year": "2008"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-05 22:10:36",
+		"id": 4959066631,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/36808876 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36808876/interest/4959066631",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "马特·达蒙"
+				},
+				{
+					"name": "汤姆·霍兰德"
+				},
+				{
+					"name": "安妮·海瑟薇"
+				},
+				{
+					"name": "罗伯特·帕丁森"
+				},
+				{
+					"name": "查理兹·塞隆"
+				},
+				{
+					"name": "赞达亚"
+				},
+				{
+					"name": "萨曼莎·莫顿"
+				},
+				{
+					"name": "约翰·雷吉扎莫"
+				},
+				{
+					"name": "露皮塔·尼永奥"
+				},
+				{
+					"name": "艾利奥特·佩吉"
+				},
+				{
+					"name": "米娅·高斯"
+				},
+				{
+					"name": "乔·博恩瑟"
+				},
+				{
+					"name": "希米什·帕特尔"
+				},
+				{
+					"name": "本·萨弗迪"
+				},
+				{
+					"name": "比尔·欧文"
+				},
+				{
+					"name": "李威尹"
+				},
+				{
+					"name": "科里·霍金斯"
+				},
+				{
+					"name": "尼克·塔拉贝"
+				},
+				{
+					"name": "吉米·冈萨雷斯"
+				},
+				{
+					"name": "杰西·加西亚"
+				},
+				{
+					"name": "柯斯莫·贾维斯"
+				},
+				{
+					"name": "瑞恩·赫斯特"
+				},
+				{
+					"name": "特拉维斯·斯科特"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2026 / 美国 加拿大 冰岛 新西兰 摩洛哥 英国 / 动作 历史 奇幻 冒险 / 克里斯托弗·诺兰 / 马特·达蒙 汤姆·霍兰德",
+			"color_scheme": {
+				"_base_color": [
+					0.5539906103286385,
+					0.3060344827586207,
+					0.9098039215686274
+				],
+				"_avg_color": [
+					0.5930232558139535,
+					0.42574257425742573,
+					0.396078431372549
+				],
+				"primary_color_light": "4f6772",
+				"primary_color_dark": "35444c",
+				"secondary_color": "f4f8f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/36808876.jpg",
+			"directors": [
+				{
+					"name": "克里斯托弗·诺兰"
+				}
+			],
+			"genres": [
+				"动作",
+				"历史",
+				"奇幻"
+			],
+			"has_linewatch": false,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 5,
+					"title": "美国历史片榜",
+					"uri": "douban://douban.com/subject_collection/ECK4OGBSA?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "36808876",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933569626.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933569626.jpg"
+			},
+			"pubdate": [
+				"2026-08-14(中国大陆)"
+			],
+			"rating": {
+				"count": 560356,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36808876",
+			"subtype": "movie",
+			"title": "奥德赛",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/36808876",
+			"url": "https://movie.douban.com/subject/36808876/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2026"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-09-29 20:15:51",
 		"id": 4954439043,
 		"is_editable": false,
