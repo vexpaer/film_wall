@@ -2,6 +2,667 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-10-23 23:07:14",
+		"id": 4972781679,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/30394797 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/30394797/interest/4972781679",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "刘思慕"
+				},
+				{
+					"name": "梁朝伟"
+				},
+				{
+					"name": "奥卡菲娜"
+				},
+				{
+					"name": "张梦儿"
+				},
+				{
+					"name": "陈法拉"
+				},
+				{
+					"name": "杨紫琼"
+				},
+				{
+					"name": "元华"
+				},
+				{
+					"name": "王汉斌"
+				},
+				{
+					"name": "弗罗里安·穆特鲁"
+				},
+				{
+					"name": "黎明"
+				},
+				{
+					"name": "本·金斯利"
+				},
+				{
+					"name": "许玮伦"
+				},
+				{
+					"name": "库纳尔·杜德赫克"
+				},
+				{
+					"name": "周采芹"
+				},
+				{
+					"name": "乔迪·朗"
+				},
+				{
+					"name": "达拉斯·刘"
+				},
+				{
+					"name": "钱信伊"
+				},
+				{
+					"name": "钱佛南"
+				},
+				{
+					"name": "扎克·切利"
+				},
+				{
+					"name": "刘家勇"
+				},
+				{
+					"name": "赫小哈"
+				},
+				{
+					"name": "琳内特·柯伦"
+				},
+				{
+					"name": "迪·布莱德利·贝克"
+				},
+				{
+					"name": "布丽·拉尔森"
+				},
+				{
+					"name": "马克·鲁法洛"
+				},
+				{
+					"name": "蒂姆·罗斯"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2021 / 美国 澳大利亚 / 动作 科幻 奇幻 冒险 / 德斯汀·丹尼尔·克雷顿 / 刘思慕 梁朝伟",
+			"color_scheme": {
+				"_base_color": [
+					0.5476190476190476,
+					0.5283018867924528,
+					0.20784313725490197
+				],
+				"_avg_color": [
+					0.5555555555555555,
+					0.44444444444444436,
+					0.3176470588235294
+				],
+				"primary_color_light": "366172",
+				"primary_color_dark": "24404c",
+				"secondary_color": "f4f8f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/30394797.jpg",
+			"directors": [
+				{
+					"name": "德斯汀·丹尼尔·克雷顿"
+				}
+			],
+			"genres": [
+				"动作",
+				"科幻",
+				"奇幻"
+			],
+			"has_linewatch": false,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 10,
+					"title": "第50届土星奖获奖名单",
+					"uri": "douban://douban.com/subject_collection/ECMRDP2SA?type=rank&category=movie&rank_type=award_movie"
+				}
+			],
+			"id": "30394797",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2674321872.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2674321872.jpg"
+			},
+			"pubdate": [
+				"2021-09-03(美国)"
+			],
+			"rating": {
+				"count": 242902,
+				"max": 10,
+				"star_count": 3,
+				"value": 6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/30394797",
+			"subtype": "movie",
+			"title": "尚气与十环传奇",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/30394797",
+			"url": "https://movie.douban.com/subject/30394797/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2021"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-10-23 23:07:14"
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-22 19:26:57",
+		"id": 4971849423,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/1291584 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1291584/interest/4971849423",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "乌玛·瑟曼"
+				},
+				{
+					"name": "大卫·卡拉丁"
+				},
+				{
+					"name": "刘家辉"
+				},
+				{
+					"name": "迈克尔·马德森"
+				},
+				{
+					"name": "达丽尔·汉纳"
+				},
+				{
+					"name": "薇薇卡·福克斯"
+				},
+				{
+					"name": "刘玉玲"
+				},
+				{
+					"name": "塞缪尔·杰克逊"
+				},
+				{
+					"name": "佩拉·哈莉-贾德林"
+				},
+				{
+					"name": "迈克尔·帕克斯"
+				},
+				{
+					"name": "克拉克·米德尔顿"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2004 / 美国 / 动作 惊悚 犯罪 / 昆汀·塔伦蒂诺 / 乌玛·瑟曼 大卫·卡拉丁",
+			"color_scheme": {
+				"_base_color": [
+					0.14412238325281804,
+					0.8380566801619433,
+					0.9686274509803922
+				],
+				"_avg_color": [
+					0.13636363636363633,
+					0.8265895953757225,
+					0.6784313725490196
+				],
+				"primary_color_light": "a5921a",
+				"primary_color_dark": "7f7114",
+				"secondary_color": "f9f9f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/1291584.jpg",
+			"directors": [
+				{
+					"name": "昆汀·塔伦蒂诺"
+				}
+			],
+			"genres": [
+				"动作",
+				"惊悚",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 4,
+					"title": "高分复仇电影榜",
+					"uri": "douban://douban.com/subject_collection/ECQAPKOQI?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "1291584",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1910897532.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1910897532.jpg"
+			},
+			"pubdate": [
+				"2004-04-08(洛杉矶首映)"
+			],
+			"rating": {
+				"count": 388417,
+				"max": 10,
+				"star_count": 4,
+				"value": 8.1
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/1291584",
+			"subtype": "movie",
+			"title": "杀死比尔2",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/1291584",
+			"url": "https://movie.douban.com/subject/1291584/",
+			"vendor_desc": "独播",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png"
+			],
+			"year": "2004"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-22 19:26:50",
+		"id": 4971849322,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/1291580 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1291580/interest/4971849322",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "乌玛·瑟曼"
+				},
+				{
+					"name": "刘玉玲"
+				},
+				{
+					"name": "薇薇卡·福克斯"
+				},
+				{
+					"name": "达丽尔·汉纳"
+				},
+				{
+					"name": "大卫·卡拉丁"
+				},
+				{
+					"name": "迈克尔·马德森"
+				},
+				{
+					"name": "朱莉·德赖弗斯"
+				},
+				{
+					"name": "栗山千明"
+				},
+				{
+					"name": "千叶真一"
+				},
+				{
+					"name": "刘家辉"
+				},
+				{
+					"name": "迈克尔·帕克斯"
+				},
+				{
+					"name": "迈克尔·鲍文"
+				},
+				{
+					"name": "国村隼"
+				},
+				{
+					"name": "大叶健二"
+				},
+				{
+					"name": "前田爱"
+				},
+				{
+					"name": "楠见尚己"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2003 / 美国 / 动作 惊悚 犯罪 / 昆汀·塔伦蒂诺 / 乌玛·瑟曼 刘玉玲",
+			"color_scheme": {
+				"_base_color": [
+					0.14382402707275804,
+					0.8491379310344827,
+					0.9098039215686274
+				],
+				"_avg_color": [
+					0.13870967741935483,
+					0.8072916666666666,
+					0.7529411764705882
+				],
+				"primary_color_light": "a59219",
+				"primary_color_dark": "7f7013",
+				"secondary_color": "f9f9f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/1291580.jpg",
+			"directors": [
+				{
+					"name": "昆汀·塔伦蒂诺"
+				}
+			],
+			"genres": [
+				"动作",
+				"惊悚",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 17,
+					"title": "评分最高动作片",
+					"uri": "douban://douban.com/subject_collection/movie_action?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "1291580",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2493495946.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2493495946.jpg"
+			},
+			"pubdate": [
+				"2003-09-29(好莱坞首映)"
+			],
+			"rating": {
+				"count": 661391,
+				"max": 10,
+				"star_count": 4,
+				"value": 8.4
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/1291580",
+			"subtype": "movie",
+			"title": "杀死比尔",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/1291580",
+			"url": "https://movie.douban.com/subject/1291580/",
+			"vendor_desc": "独播",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png"
+			],
+			"year": "2003"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-10-22 19:26:00",
+		"id": 4971848891,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/1309027 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1309027/interest/4971848891",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "杰西卡·阿尔芭"
+				},
+				{
+					"name": "布鲁斯·威利斯"
+				},
+				{
+					"name": "克里夫·欧文"
+				},
+				{
+					"name": "本尼西奥·德尔·托罗"
+				},
+				{
+					"name": "罗莎里奥·道森"
+				},
+				{
+					"name": "布莱特妮·墨菲"
+				},
+				{
+					"name": "米基·洛克"
+				},
+				{
+					"name": "阿丽克西斯·布莱德尔"
+				},
+				{
+					"name": "乔什·哈奈特"
+				},
+				{
+					"name": "戴文·青木"
+				},
+				{
+					"name": "鲍沃斯·布斯"
+				},
+				{
+					"name": "祖德·塞克利拉"
+				},
+				{
+					"name": "Jeffrey J. Dashnaw"
+				},
+				{
+					"name": "杰森·道格拉斯"
+				},
+				{
+					"name": "迈克·克拉克·邓肯"
+				},
+				{
+					"name": "汤米·弗拉纳根"
+				},
+				{
+					"name": "里克·戈麦斯"
+				},
+				{
+					"name": "卡拉·古奇诺"
+				},
+				{
+					"name": "鲁格·豪尔"
+				},
+				{
+					"name": "David H. Hickey"
+				},
+				{
+					"name": "尼基·凯特"
+				},
+				{
+					"name": "杰米·金"
+				},
+				{
+					"name": "迈克尔·马德森"
+				},
+				{
+					"name": "伊桑·曼尼奎斯"
+				},
+				{
+					"name": "约翰·麦克劳德"
+				},
+				{
+					"name": "克拉克·米德尔顿"
+				},
+				{
+					"name": "弗兰克·米勒"
+				},
+				{
+					"name": "伊桑·瑞恩斯"
+				},
+				{
+					"name": "尼克·奥弗曼"
+				},
+				{
+					"name": "马可·佩雷拉"
+				},
+				{
+					"name": "兰德尔·瑞德"
+				},
+				{
+					"name": "玛丽·谢尔顿"
+				},
+				{
+					"name": "尼克·斯塔尔"
+				},
+				{
+					"name": "保罗·T·泰勒"
+				},
+				{
+					"name": "肯·托马斯"
+				},
+				{
+					"name": "Rico Torres"
+				},
+				{
+					"name": "麦肯兹·韦加"
+				},
+				{
+					"name": "阿里·维文"
+				},
+				{
+					"name": "克里斯·华纳"
+				},
+				{
+					"name": "伊利亚·伍德"
+				},
+				{
+					"name": "杰西卡·黑尔"
+				},
+				{
+					"name": "Sammy Harte"
+				},
+				{
+					"name": "劳伦伊莱恩爱德森"
+				},
+				{
+					"name": "Texas"
+				},
+				{
+					"name": "艾米·罗宾"
+				},
+				{
+					"name": "罗伯特·罗德里格兹"
+				},
+				{
+					"name": "彭妮·维塔尔"
+				},
+				{
+					"name": "凯瑟琳·威利斯"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2005 / 美国 / 动作 惊悚 犯罪 / 弗兰克·米勒 罗伯特·罗德里格兹 昆汀·塔伦蒂诺 / 杰西卡·阿尔芭 布鲁斯·威利斯",
+			"color_scheme": {
+				"_base_color": [
+					0.7499999999999997,
+					0.03773584905660377,
+					0.20784313725490197
+				],
+				"_avg_color": [
+					0.9848484848484846,
+					0.130952380952381,
+					0.32941176470588235
+				],
+				"primary_color_light": "706e72",
+				"primary_color_dark": "4b494c",
+				"secondary_color": "f7f4f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/1309027.jpg",
+			"directors": [
+				{
+					"name": "弗兰克·米勒"
+				},
+				{
+					"name": "罗伯特·罗德里格兹"
+				},
+				{
+					"name": "昆汀·塔伦蒂诺"
+				}
+			],
+			"genres": [
+				"动作",
+				"惊悚",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 10,
+					"title": "高分暴力电影榜",
+					"uri": "douban://douban.com/subject_collection/ECZYPMVHA?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "1309027",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1644472130.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1644472130.jpg"
+			},
+			"pubdate": [
+				"2005-04-01(美国)"
+			],
+			"rating": {
+				"count": 217335,
+				"max": 10,
+				"star_count": 4,
+				"value": 8.4
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/1309027",
+			"subtype": "movie",
+			"title": "罪恶之城",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/1309027",
+			"url": "https://movie.douban.com/subject/1309027/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+			],
+			"year": "2005"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-10-12 01:48:01",
 		"id": 4963898389,
 		"is_editable": false,
