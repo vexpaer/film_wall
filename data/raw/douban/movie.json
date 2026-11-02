@@ -2,6 +2,300 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-10-27 12:30:11",
+		"id": 4975656915,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/34982236 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/34982236/interest/4975656915",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "雷佳音"
+				},
+				{
+					"name": "张子枫"
+				},
+				{
+					"name": "张新成"
+				},
+				{
+					"name": "刘琳"
+				},
+				{
+					"name": "王圣迪"
+				},
+				{
+					"name": "耿乐"
+				},
+				{
+					"name": "王骁"
+				},
+				{
+					"name": "王宥钧"
+				},
+				{
+					"name": "胡连馨"
+				},
+				{
+					"name": "是安"
+				},
+				{
+					"name": "林子烨"
+				},
+				{
+					"name": "傅铂涵"
+				},
+				{
+					"name": "王瑞欣"
+				},
+				{
+					"name": "彭浩森"
+				},
+				{
+					"name": "吴幸键"
+				},
+				{
+					"name": "刘亚锟"
+				},
+				{
+					"name": "倪妮"
+				},
+				{
+					"name": "童瑶"
+				},
+				{
+					"name": "万茜"
+				},
+				{
+					"name": "刘佳"
+				},
+				{
+					"name": "秦焰"
+				},
+				{
+					"name": "李传缨"
+				},
+				{
+					"name": "赵达"
+				},
+				{
+					"name": "翟小兴"
+				},
+				{
+					"name": "田雷"
+				},
+				{
+					"name": "来喜"
+				},
+				{
+					"name": "句号"
+				},
+				{
+					"name": "张海宇"
+				},
+				{
+					"name": "王影璐"
+				},
+				{
+					"name": "范帅琦"
+				},
+				{
+					"name": "柯宇"
+				},
+				{
+					"name": "郑家伦"
+				},
+				{
+					"name": "霍青"
+				},
+				{
+					"name": "荣飞"
+				},
+				{
+					"name": "郭紫铭"
+				},
+				{
+					"name": "郭睿绅"
+				},
+				{
+					"name": "刘思莹"
+				},
+				{
+					"name": "陈子妍"
+				},
+				{
+					"name": "韩浩"
+				},
+				{
+					"name": "朱彬予"
+				},
+				{
+					"name": "王亭文"
+				},
+				{
+					"name": "季妍霏"
+				},
+				{
+					"name": "林夕"
+				},
+				{
+					"name": "李函熹"
+				},
+				{
+					"name": "薛博文"
+				},
+				{
+					"name": "季承"
+				},
+				{
+					"name": "肖禹男"
+				},
+				{
+					"name": "董芝祺"
+				},
+				{
+					"name": "黄政浩"
+				},
+				{
+					"name": "李添诺"
+				},
+				{
+					"name": "李梓伊"
+				},
+				{
+					"name": "王丽涵"
+				},
+				{
+					"name": "刘越东"
+				},
+				{
+					"name": "田淼"
+				},
+				{
+					"name": "李勤勤"
+				},
+				{
+					"name": "朱薇薇"
+				},
+				{
+					"name": "陈丽娜"
+				},
+				{
+					"name": "曲高位"
+				},
+				{
+					"name": "曹凯"
+				},
+				{
+					"name": "丁子玲"
+				},
+				{
+					"name": "花昆"
+				},
+				{
+					"name": "傅风男"
+				},
+				{
+					"name": "李洪权"
+				},
+				{
+					"name": "苑冉"
+				},
+				{
+					"name": "朱俊麟"
+				},
+				{
+					"name": "许晋旗"
+				},
+				{
+					"name": "王翰闻"
+				},
+				{
+					"name": "韦奕波"
+				},
+				{
+					"name": "常海波"
+				},
+				{
+					"name": "周熙雯"
+				},
+				{
+					"name": "余骁瑞"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2022 / 中国大陆 / 剧情 爱情 / 沈严 / 雷佳音 张子枫",
+			"color_scheme": {
+				"_base_color": [
+					0.9722222222222222,
+					0.5675675675675677,
+					0.2901960784313726
+				],
+				"_avg_color": [
+					0.10109289617486339,
+					0.6931818181818181,
+					0.6901960784313725
+				],
+				"primary_color_light": "a54757",
+				"primary_color_dark": "7f3743",
+				"secondary_color": "f9f4f5",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/34982236.jpg",
+			"directors": [
+				{
+					"name": "沈严"
+				}
+			],
+			"genres": [
+				"剧情",
+				"爱情"
+			],
+			"has_linewatch": true,
+			"honor_infos": [],
+			"id": "34982236",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2876345437.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2876345437.jpg"
+			},
+			"pubdate": [
+				"2022-07-22(中国大陆)"
+			],
+			"rating": {
+				"count": 127456,
+				"max": 10,
+				"star_count": 3.5,
+				"value": 7.3
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/34982236",
+			"subtype": "tv",
+			"title": "天才基本法",
+			"type": "tv",
+			"uri": "douban://douban.com/tv/34982236",
+			"url": "https://movie.douban.com/subject/34982236/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2022"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-10-27 12:30:11"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-10-23 23:07:14",
 		"id": 4972781679,
 		"is_editable": false,

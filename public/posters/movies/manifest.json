@@ -2076,6 +2076,11 @@
       "provider": "douban",
       "source": "https://img1.doubanio.com/view/photo/m_ratio_poster/public/p2869521768.jpg"
     },
+    "34982236": {
+      "path": "posters/movies/34982236.jpg",
+      "provider": "douban",
+      "source": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2876345437.jpg"
+    },
     "35010610": {
       "path": "posters/movies/35010610.jpg",
       "provider": "douban",
