@@ -2,6 +2,839 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-11-14 15:55:19",
+		"id": 4988857540,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/3213173 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/3213173/interest/4988857540",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "艾玛·斯通"
+				},
+				{
+					"name": "阿曼达·贝尼斯"
+				},
+				{
+					"name": "佩恩·巴杰利"
+				},
+				{
+					"name": "托马斯·哈登·丘奇"
+				},
+				{
+					"name": "派翠西娅·克拉克森"
+				},
+				{
+					"name": "凯姆·吉甘戴"
+				},
+				{
+					"name": "丹·伯德"
+				},
+				{
+					"name": "丽莎·库卓"
+				},
+				{
+					"name": "马尔科姆·麦克道威尔"
+				},
+				{
+					"name": "艾莉森·米夏卡"
+				},
+				{
+					"name": "斯坦利·图齐"
+				},
+				{
+					"name": "弗莱德·阿米森"
+				},
+				{
+					"name": "朱丽叶·戈利亚"
+				},
+				{
+					"name": "杰克·桑维"
+				},
+				{
+					"name": "摩根·鲁斯勒"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2010 / 美国 / 喜剧 爱情 / 威尔·古勒 / 艾玛·斯通 阿曼达·贝尼斯",
+			"color_scheme": {
+				"_base_color": [
+					0.4047619047619048,
+					0.4117647058823529,
+					0.26666666666666666
+				],
+				"_avg_color": [
+					0.22222222222222202,
+					0.1027397260273973,
+					0.5725490196078431
+				],
+				"primary_color_light": "61a57e",
+				"primary_color_dark": "4b7f61",
+				"secondary_color": "f4f9f7",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/3213173.jpg",
+			"directors": [
+				{
+					"name": "威尔·古勒"
+				}
+			],
+			"genres": [
+				"喜剧",
+				"爱情"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 2,
+					"title": "第20届MTV电影奖获奖名单",
+					"uri": "douban://douban.com/subject_collection/ECX4JOM3Q?type=rank&category=movie&rank_type=award_movie"
+				}
+			],
+			"id": "3213173",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p973944180.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p973944180.jpg"
+			},
+			"pubdate": [
+				"2010-09-17"
+			],
+			"rating": {
+				"count": 59619,
+				"max": 10,
+				"star_count": 3.5,
+				"value": 6.7
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/3213173",
+			"subtype": "movie",
+			"title": "绯闻计划",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/3213173",
+			"url": "https://movie.douban.com/subject/3213173/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+			],
+			"year": "2010"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-11-14 15:55:19"
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-11-14 15:52:37",
+		"id": 4878105770,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/30166972 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/30166972/interest/4878105770",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "周冬雨"
+				},
+				{
+					"name": "易烊千玺"
+				},
+				{
+					"name": "尹昉"
+				},
+				{
+					"name": "周也"
+				},
+				{
+					"name": "吴越"
+				},
+				{
+					"name": "黄觉"
+				},
+				{
+					"name": "张艺凡"
+				},
+				{
+					"name": "张耀"
+				},
+				{
+					"name": "张歆怡"
+				},
+				{
+					"name": "赵润南"
+				},
+				{
+					"name": "郜玄铭"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2019 / 中国大陆 中国香港 / 剧情 爱情 犯罪 / 曾国祥 / 周冬雨 易烊千玺",
+			"color_scheme": {
+				"_base_color": [
+					0.5075757575757575,
+					0.34375,
+					0.25098039215686274
+				],
+				"_avg_color": [
+					0.4666666666666666,
+					0.14563106796116507,
+					0.403921568627451
+				],
+				"primary_color_light": "4b7072",
+				"primary_color_dark": "324b4c",
+				"secondary_color": "f4f9f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/30166972.jpg",
+			"directors": [
+				{
+					"name": "曾国祥"
+				}
+			],
+			"genres": [
+				"剧情",
+				"爱情",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 1,
+					"title": "中国大陆犯罪片榜",
+					"uri": "douban://douban.com/subject_collection/ECWAPHUIA?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "30166972",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2572166063.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2572166063.jpg"
+			},
+			"pubdate": [
+				"2019-10-25(中国大陆)"
+			],
+			"rating": {
+				"count": 1576284,
+				"max": 10,
+				"star_count": 4,
+				"value": 8.2
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/30166972",
+			"subtype": "movie",
+			"title": "少年的你",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/30166972",
+			"url": "https://movie.douban.com/subject/30166972/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img9.doubanio.com/f/frodo/6c7b857e6b2255201e73bf83732d95d572f3f9f7/pics/vendors/iqiyi.png"
+			],
+			"year": "2019"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-11-11 19:04:10",
+		"id": 4986895546,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/33408073 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/33408073/interest/4986895546",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "杰弗里·怀特"
+				},
+				{
+					"name": "查德维克·博斯曼"
+				},
+				{
+					"name": "海莉·阿特维尔"
+				},
+				{
+					"name": "塞巴斯蒂安·斯坦"
+				},
+				{
+					"name": "马克·鲁法洛"
+				},
+				{
+					"name": "本尼迪克特·康伯巴奇"
+				},
+				{
+					"name": "汤姆·希德勒斯顿"
+				},
+				{
+					"name": "克里斯·海姆斯沃斯"
+				},
+				{
+					"name": "娜塔莉·波特曼"
+				},
+				{
+					"name": "塞缪尔·杰克逊"
+				},
+				{
+					"name": "保罗·路德"
+				},
+				{
+					"name": "杰瑞米·雷纳"
+				},
+				{
+					"name": "保罗·贝坦尼"
+				},
+				{
+					"name": "乔什·基顿"
+				},
+				{
+					"name": "米克·温格特"
+				},
+				{
+					"name": "亚历山德拉·丹尼尔斯"
+				},
+				{
+					"name": "辛希亚·卡耶·麦克威廉姆斯"
+				},
+				{
+					"name": "迈克尔·B·乔丹"
+				},
+				{
+					"name": "丹娜·奎里拉"
+				},
+				{
+					"name": "乔恩·费儒"
+				},
+				{
+					"name": "安吉拉·贝塞特"
+				},
+				{
+					"name": "唐·钱德尔"
+				},
+				{
+					"name": "安迪·瑟金斯"
+				},
+				{
+					"name": "王汉斌"
+				},
+				{
+					"name": "迈克尔·道格拉斯"
+				},
+				{
+					"name": "乔什·布洛林"
+				},
+				{
+					"name": "凯伦·吉兰"
+				},
+				{
+					"name": "蒂尔达·斯文顿"
+				},
+				{
+					"name": "克拉克·格雷格"
+				},
+				{
+					"name": "凯特·戴琳斯"
+				},
+				{
+					"name": "迈克尔·鲁克"
+				},
+				{
+					"name": "多米尼克·库珀"
+				},
+				{
+					"name": "杰米·亚历山大"
+				},
+				{
+					"name": "托比·琼斯"
+				},
+				{
+					"name": "弗雷德·塔特西奥"
+				},
+				{
+					"name": "彼得·迈克尔"
+				},
+				{
+					"name": "塔伊加·维迪提"
+				},
+				{
+					"name": "罗宾·阿特金·唐斯"
+				},
+				{
+					"name": "汤姆·沃恩-劳勒"
+				},
+				{
+					"name": "大卫·博特"
+				},
+				{
+					"name": "黛布拉·威尔逊"
+				},
+				{
+					"name": "马修·伍德"
+				},
+				{
+					"name": "约翰·卡尼"
+				},
+				{
+					"name": "艾米丽·万凯普"
+				},
+				{
+					"name": "寇碧·史莫德斯"
+				},
+				{
+					"name": "瑞秋·麦克亚当斯"
+				},
+				{
+					"name": "哈德森·汤梅斯"
+				},
+				{
+					"name": "蕾克·贝尔"
+				},
+				{
+					"name": "杰曼·翰苏"
+				},
+				{
+					"name": "贝丝·霍伊特"
+				},
+				{
+					"name": "艾克·阿玛迪"
+				},
+				{
+					"name": "伊万杰琳·莉莉"
+				},
+				{
+					"name": "斯坦利·图齐"
+				},
+				{
+					"name": "迈克尔·帕特里克·麦克吉尔"
+				},
+				{
+					"name": "杰夫·高布伦"
+				},
+				{
+					"name": "莱丝莉·比伯"
+				},
+				{
+					"name": "弗兰克·格里罗"
+				},
+				{
+					"name": "乔治·圣皮埃尔"
+				},
+				{
+					"name": "布莱恩·T·德莱尼"
+				},
+				{
+					"name": "克里斯·沙利文"
+				},
+				{
+					"name": "瑞切尔·豪斯"
+				},
+				{
+					"name": "本尼西奥·德尔·托罗"
+				},
+				{
+					"name": "布莱德利·惠特福德"
+				},
+				{
+					"name": "凯莉·库恩"
+				},
+				{
+					"name": "奥齐奥马·阿卡加"
+				},
+				{
+					"name": "赛斯·格林"
+				},
+				{
+					"name": "基夫·范登·霍伊维尔"
+				},
+				{
+					"name": "奥菲利亚·拉维邦德"
+				},
+				{
+					"name": "罗斯·马昆德"
+				},
+				{
+					"name": "马克斯·迈特尔曼"
+				},
+				{
+					"name": "斯蒂芬妮·潘尼斯洛"
+				},
+				{
+					"name": "乔塞特·伊尔斯"
+				},
+				{
+					"name": "达瑞尔·哈蒙德"
+				},
+				{
+					"name": "克兰西·布朗"
+				},
+				{
+					"name": "库尔特·拉塞尔"
+				},
+				{
+					"name": "肖恩·古恩"
+				},
+				{
+					"name": "大卫·达斯马齐连"
+				},
+				{
+					"name": "尼尔·麦克唐纳"
+				},
+				{
+					"name": "查克·比利"
+				},
+				{
+					"name": "尚恩·斯威特"
+				},
+				{
+					"name": "大卫·陈"
+				},
+				{
+					"name": "塔妮娅·惠洛克"
+				},
+				{
+					"name": "马迪克斯·罗宾森"
+				},
+				{
+					"name": "迈克尔·拉尔夫"
+				},
+				{
+					"name": "阿瑟·奥尔蒂斯"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2021 / 美国 / 动作 动画 奇幻 冒险 / 布莱恩·安德鲁斯 / 杰弗里·怀特 查德维克·博斯曼",
+			"color_scheme": {
+				"_base_color": [
+					0.051987767584097865,
+					0.5165876777251184,
+					0.8274509803921568
+				],
+				"_avg_color": [
+					0.9623655913978495,
+					0.3229166666666667,
+					0.3764705882352941
+				],
+				"primary_color_light": "724937",
+				"primary_color_dark": "4c3124",
+				"secondary_color": "f9f6f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/33408073.jpg",
+			"directors": [
+				{
+					"name": "布莱恩·安德鲁斯"
+				}
+			],
+			"genres": [
+				"动作",
+				"动画",
+				"奇幻"
+			],
+			"has_linewatch": false,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 11,
+					"title": "第12届美国评论家选择电视奖获奖名单",
+					"uri": "douban://douban.com/subject_collection/EC3I7CL5A?type=rank&category=movie&rank_type=award_movie"
+				}
+			],
+			"id": "33408073",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2669066997.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2669066997.jpg"
+			},
+			"pubdate": [
+				"2021-08-11(美国)"
+			],
+			"rating": {
+				"count": 59262,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/33408073",
+			"subtype": "tv",
+			"title": "假如…？ 第一季",
+			"type": "tv",
+			"uri": "douban://douban.com/tv/33408073",
+			"url": "https://movie.douban.com/subject/33408073/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2021"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-11-11 19:03:49",
+		"id": 4986895335,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/25884510 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/25884510/interest/4986895335",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "凯伦·吉兰"
+				},
+				{
+					"name": "约翰·赵"
+				},
+				{
+					"name": "山姆·莱文"
+				},
+				{
+					"name": "吉莲·韦格曼"
+				},
+				{
+					"name": "大卫·哈雷伍德"
+				},
+				{
+					"name": "提姆·皮裴"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2014 / 美国 / 喜剧 / 朱莉·安妮·罗宾逊 / 凯伦·吉兰 约翰·赵",
+			"color_scheme": {
+				"_base_color": [
+					0.1035598705501618,
+					0.46396396396396394,
+					0.8705882352941177
+				],
+				"_avg_color": [
+					0.07323232323232322,
+					0.5409836065573771,
+					0.47843137254901963
+				],
+				"primary_color_light": "725e3d",
+				"primary_color_dark": "4c3f29",
+				"secondary_color": "f9f8f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/25884510.jpg",
+			"directors": [
+				{
+					"name": "朱莉·安妮·罗宾逊"
+				}
+			],
+			"genres": [
+				"喜剧"
+			],
+			"has_linewatch": false,
+			"honor_infos": [],
+			"id": "25884510",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2194283268.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2194283268.jpg"
+			},
+			"pubdate": [
+				"2014-09-30(美国)"
+			],
+			"rating": {
+				"count": 69955,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.5
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/25884510",
+			"subtype": "tv",
+			"title": "再造淑女",
+			"type": "tv",
+			"uri": "douban://douban.com/tv/25884510",
+			"url": "https://movie.douban.com/subject/25884510/",
+			"vendor_desc": "",
+			"vendor_icons": [],
+			"year": "2014"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-11-11 19:03:21",
+		"id": 4986895073,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/26284593 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/26284593/interest/4986895073",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "艾玛·沃森"
+				},
+				{
+					"name": "汤姆·汉克斯"
+				},
+				{
+					"name": "格伦妮·海德利"
+				},
+				{
+					"name": "比尔·帕克斯顿"
+				},
+				{
+					"name": "凯伦·吉兰"
+				},
+				{
+					"name": "埃拉·科尔特兰"
+				},
+				{
+					"name": "贝克"
+				},
+				{
+					"name": "内森·科德里"
+				},
+				{
+					"name": "马莫多·阿西"
+				},
+				{
+					"name": "约翰·博耶加"
+				},
+				{
+					"name": "诺玛·索尔迪瓦尔"
+				},
+				{
+					"name": "伊芙·戈登"
+				},
+				{
+					"name": "帕顿·奥斯瓦尔特"
+				},
+				{
+					"name": "阿米尔·塔莱"
+				},
+				{
+					"name": "普娜·贾甘纳坦"
+				},
+				{
+					"name": "王爱伦"
+				},
+				{
+					"name": "黄谷悦"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2017 / 阿联酋 美国 / 剧情 科幻 惊悚 / 詹姆斯·庞索特 / 艾玛·沃森 汤姆·汉克斯",
+			"color_scheme": {
+				"_base_color": [
+					0.01433691756272402,
+					0.6241610738255033,
+					0.5843137254901961
+				],
+				"_avg_color": [
+					0.019125683060109294,
+					0.3609467455621302,
+					0.6627450980392157
+				],
+				"primary_color_light": "a5473e",
+				"primary_color_dark": "7f362f",
+				"secondary_color": "f9f5f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/26284593.jpg",
+			"directors": [
+				{
+					"name": "詹姆斯·庞索特"
+				}
+			],
+			"genres": [
+				"剧情",
+				"科幻",
+				"惊悚"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 7,
+					"title": "第19届美国青少年选择奖获奖名单",
+					"uri": "douban://douban.com/subject_collection/ECTZDKC6Y?type=rank&category=movie&rank_type=award_movie"
+				}
+			],
+			"id": "26284593",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2447253459.jpg",
+				"normal": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2447253459.jpg"
+			},
+			"pubdate": [
+				"2017-04-26(翠贝卡电影节)"
+			],
+			"rating": {
+				"count": 10661,
+				"max": 10,
+				"star_count": 3,
+				"value": 5.6
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/26284593",
+			"subtype": "movie",
+			"title": "圆圈",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/26284593",
+			"url": "https://movie.douban.com/subject/26284593/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/88a62f5e0cf9981c910e60f4421c3e66aac2c9bc/pics/vendors/bilibili.png"
+			],
+			"year": "2017"
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-10-27 12:30:11",
 		"id": 4975656915,
 		"is_editable": false,
