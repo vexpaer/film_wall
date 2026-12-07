@@ -2,6 +2,130 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-07 00:29:42",
+		"id": 5007712767,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/movie/36600459 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/36600459/interest/5007712767",
+		"status": "done",
+		"subject": {
+			"actors": [
+				{
+					"name": "成龙"
+				},
+				{
+					"name": "张子枫"
+				},
+				{
+					"name": "梁家辉"
+				},
+				{
+					"name": "此沙"
+				},
+				{
+					"name": "文俊辉"
+				},
+				{
+					"name": "周政杰"
+				},
+				{
+					"name": "王紫逸"
+				},
+				{
+					"name": "郎月婷"
+				},
+				{
+					"name": "林秋楠"
+				},
+				{
+					"name": "王振威"
+				},
+				{
+					"name": "李哲坤"
+				}
+			],
+			"album_no_interact": false,
+			"article_intros": [],
+			"card_subtitle": "2025 / 中国大陆 中国香港 / 剧情 动作 犯罪 / 杨子 / 成龙 张子枫",
+			"color_scheme": {
+				"_base_color": [
+					0.6222222222222222,
+					0.31914893617021284,
+					0.1843137254901961
+				],
+				"_avg_color": [
+					0.6481481481481483,
+					0.10344827586206892,
+					0.3411764705882353
+				],
+				"primary_color_light": "4e5772",
+				"primary_color_dark": "343a4c",
+				"secondary_color": "f4f6f9",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou.img.lithub.cc/movie/36600459.jpg",
+			"directors": [
+				{
+					"name": "杨子"
+				}
+			],
+			"genres": [
+				"剧情",
+				"动作",
+				"犯罪"
+			],
+			"has_linewatch": true,
+			"honor_infos": [
+				{
+					"kind": "movie",
+					"rank": 11,
+					"title": "中国大陆犯罪片榜",
+					"uri": "douban://douban.com/subject_collection/ECWAPHUIA?type=rank&category=movie&rank_type=film_genre"
+				}
+			],
+			"id": "36600459",
+			"is_released": true,
+			"is_show": false,
+			"null_rating_reason": "",
+			"pic": {
+				"large": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2924069675.jpg",
+				"normal": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2924069675.jpg"
+			},
+			"pubdate": [
+				"2025-08-16(中国大陆)"
+			],
+			"rating": {
+				"count": 626296,
+				"max": 10,
+				"star_count": 4,
+				"value": 8
+			},
+			"release_date": null,
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/movie/36600459",
+			"subtype": "movie",
+			"title": "捕风追影",
+			"type": "movie",
+			"uri": "douban://douban.com/movie/36600459",
+			"url": "https://movie.douban.com/subject/36600459/",
+			"vendor_desc": "",
+			"vendor_icons": [
+				"https://img9.doubanio.com/f/frodo/fbc90f355fc45d5d2056e0d88c697f9414b56b44/pics/vendors/tencent.png",
+				"https://img3.doubanio.com/f/frodo/6fa5caade3ca480ccd95f455ee4d195ee342eb90/pics/vendors/youku.png",
+				"https://img2.doubanio.com/f/frodo/8e1b7f8b48804cf759fc411e75d62c5ffd4f8f42/pics/vendors/migu_video.png"
+			],
+			"year": "2025"
+		},
+		"tags": [],
+		"vote_count": 0,
+		"star_time": "2026-12-07 00:29:42"
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-11-14 15:55:19",
 		"id": 4988857540,
 		"is_editable": false,
